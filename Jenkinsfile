@@ -1,22 +1,20 @@
 
-
 pipeline {
     agent any
 
     stages {
         stage('Build') {
             steps {
-                echo 'Building the project'
-                bat 'python --version'
+                echo 'Building the project...'
+                bat 'py --version'
             }
         }
 
         stage('Test') {
             steps {
-                echo 'Running Python program'
-                bat 'python test.py'
+                echo 'Running Python program...'
+                bat 'py test.py'
             }
         }
     }
 }
-
